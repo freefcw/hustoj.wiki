@@ -11,7 +11,7 @@ CREATE TABLE `options` (
   `desc` varchar(128) NOT NULL DEFAULT '',
   `value` varchar(128) NOT NULL DEFAULT '',
   PRIMARY KEY (`option_id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 INSERT INTO `options` (`option_id`, `name`, `desc`, `value`)
 VALUES
